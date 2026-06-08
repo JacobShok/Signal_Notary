@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# Experiment output (regenerated when you run the code)
+tampered_signal.json
+newfile.txt
